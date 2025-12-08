@@ -5,6 +5,8 @@ import TagList from "./components/TagList";
 import type { Tag } from "./components/TagList";
 import type { Profile } from "./components/ProfileCard";
 import ProfileCard from "./components/ProfileCard";
+import Counter from "./components/Counter";
+import ListGenerator from "./components/ListGenerator";
 
 const tags: Tag[] = [
   { content: "Beginner-Friendly", color: "green" },
@@ -99,6 +101,13 @@ function App() {
               isOnline={profile.isOnline}
             />
           ))}
+        </div>
+        <div className="flex flex-col gap-4 justify-center items-center m-8">
+          <h2 className="text-5xl text-amber-50">Random Counter</h2>
+          <Counter />
+        </div>
+        <div className="flex flex-col gap-4 justify-center items-center m-8">
+          <ListGenerator />
         </div>
       </main>
     </div>
